@@ -1,0 +1,9 @@
+INFO:root:Servidor iniciado
+INFO:waitress:Serving on http://0.0.0.0:8080
+INFO:root:Servidor iniciado
+INFO:root:Servidor iniciado
+INFO:waitress:Serving on http://0.0.0.0:8082
+INFO:root:Servidor iniciado
+INFO:waitress:Serving on http://0.0.0.0:8082
+INFO:root:Servidor iniciado
+INFO:waitress:Serving on http://0.0.0.0:8082
